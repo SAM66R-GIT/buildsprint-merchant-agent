@@ -1,0 +1,26 @@
+[
+  {
+    "merchant_id": "m1",
+    "name": "Qissa Brew Café",
+    "area": "University Road",
+    "category": "Specialty Coffee & Bakery",
+    "min_margin_pct": 35,
+    "max_discount_pct": 25
+  },
+  {
+    "merchant_id": "m2",
+    "name": "Aura Studio",
+    "area": "Saddar",
+    "category": "Salon & Wellness",
+    "min_margin_pct": 40,
+    "max_discount_pct": 15
+  },
+  {
+    "merchant_id": "m3",
+    "name": "Khyber Threads",
+    "area": "Hayatabad",
+    "category": "Apparel & Streetwear",
+    "min_margin_pct": 30,
+    "max_discount_pct": 20
+  }
+]

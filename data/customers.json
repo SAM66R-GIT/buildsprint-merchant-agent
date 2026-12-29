@@ -1,0 +1,322 @@
+[
+  {
+    "customer_id": "c001",
+    "name": "Maham Orakzai",
+    "area": "University Road",
+    "segment": "budget_students",
+    "last_visit_days": 5,
+    "avg_spend_pkr": 950
+  },
+  {
+    "customer_id": "c002",
+    "name": "Haris Marwat",
+    "area": "Board Bazaar",
+    "segment": "weekend_regulars",
+    "last_visit_days": 10,
+    "avg_spend_pkr": 4100
+  },
+  {
+    "customer_id": "c003",
+    "name": "Zainab Shinwari",
+    "area": "Hayatabad",
+    "segment": "high_value_dormant",
+    "last_visit_days": 75,
+    "avg_spend_pkr": 4200
+  },
+  {
+    "customer_id": "c004",
+    "name": "Hamza Mohmand",
+    "area": "Hayatabad",
+    "segment": "budget_students",
+    "last_visit_days": 28,
+    "avg_spend_pkr": 600
+  },
+  {
+    "customer_id": "c005",
+    "name": "Saad Bangash",
+    "area": "Cantt",
+    "segment": "weekend_regulars",
+    "last_visit_days": 11,
+    "avg_spend_pkr": 4600
+  },
+  {
+    "customer_id": "c006",
+    "name": "Kamran Wazir",
+    "area": "Cantt",
+    "segment": "high_value_dormant",
+    "last_visit_days": 77,
+    "avg_spend_pkr": 9700
+  },
+  {
+    "customer_id": "c007",
+    "name": "Bilal Swati",
+    "area": "Board Bazaar",
+    "segment": "budget_students",
+    "last_visit_days": 18,
+    "avg_spend_pkr": 550
+  },
+  {
+    "customer_id": "c008",
+    "name": "Daniyal Khattak",
+    "area": "Gulbahar",
+    "segment": "weekend_regulars",
+    "last_visit_days": 9,
+    "avg_spend_pkr": 3300
+  },
+  {
+    "customer_id": "c009",
+    "name": "Noor Durrani",
+    "area": "Hayatabad",
+    "segment": "high_value_dormant",
+    "last_visit_days": 118,
+    "avg_spend_pkr": 8950
+  },
+  {
+    "customer_id": "c010",
+    "name": "Kamran Orakzai",
+    "area": "University Road",
+    "segment": "budget_students",
+    "last_visit_days": 16,
+    "avg_spend_pkr": 1100
+  },
+  {
+    "customer_id": "c011",
+    "name": "Amina Swati",
+    "area": "Saddar",
+    "segment": "weekend_regulars",
+    "last_visit_days": 10,
+    "avg_spend_pkr": 4600
+  },
+  {
+    "customer_id": "c012",
+    "name": "Amina Qureshi",
+    "area": "Cantt",
+    "segment": "high_value_dormant",
+    "last_visit_days": 107,
+    "avg_spend_pkr": 10450
+  },
+  {
+    "customer_id": "c013",
+    "name": "Haris Yousafzai",
+    "area": "University Road",
+    "segment": "budget_students",
+    "last_visit_days": 17,
+    "avg_spend_pkr": 1250
+  },
+  {
+    "customer_id": "c014",
+    "name": "Salman Orakzai",
+    "area": "University Road",
+    "segment": "weekend_regulars",
+    "last_visit_days": 13,
+    "avg_spend_pkr": 2300
+  },
+  {
+    "customer_id": "c015",
+    "name": "Usman Marwat",
+    "area": "University Road",
+    "segment": "high_value_dormant",
+    "last_visit_days": 58,
+    "avg_spend_pkr": 10950
+  },
+  {
+    "customer_id": "c016",
+    "name": "Iqra Wazir",
+    "area": "Hayatabad",
+    "segment": "budget_students",
+    "last_visit_days": 9,
+    "avg_spend_pkr": 600
+  },
+  {
+    "customer_id": "c017",
+    "name": "Sana Swati",
+    "area": "Warsak Road",
+    "segment": "weekend_regulars",
+    "last_visit_days": 9,
+    "avg_spend_pkr": 3100
+  },
+  {
+    "customer_id": "c018",
+    "name": "Amina Yousafzai",
+    "area": "University Road",
+    "segment": "high_value_dormant",
+    "last_visit_days": 109,
+    "avg_spend_pkr": 11700
+  },
+  {
+    "customer_id": "c019",
+    "name": "Ayesha Khattak",
+    "area": "University Road",
+    "segment": "budget_students",
+    "last_visit_days": 11,
+    "avg_spend_pkr": 850
+  },
+  {
+    "customer_id": "c020",
+    "name": "Noor Orakzai",
+    "area": "Board Bazaar",
+    "segment": "weekend_regulars",
+    "last_visit_days": 11,
+    "avg_spend_pkr": 4400
+  },
+  {
+    "customer_id": "c021",
+    "name": "Daniyal Swati",
+    "area": "University Road",
+    "segment": "high_value_dormant",
+    "last_visit_days": 70,
+    "avg_spend_pkr": 8200
+  },
+  {
+    "customer_id": "c022",
+    "name": "Maryam Jadoon",
+    "area": "Hayatabad",
+    "segment": "budget_students",
+    "last_visit_days": 26,
+    "avg_spend_pkr": 1200
+  },
+  {
+    "customer_id": "c023",
+    "name": "Daniyal Orakzai",
+    "area": "Cantt",
+    "segment": "weekend_regulars",
+    "last_visit_days": 1,
+    "avg_spend_pkr": 3300
+  },
+  {
+    "customer_id": "c024",
+    "name": "Daniyal Orakzai",
+    "area": "Cantt",
+    "segment": "high_value_dormant",
+    "last_visit_days": 57,
+    "avg_spend_pkr": 11200
+  },
+  {
+    "customer_id": "c025",
+    "name": "Bilal Jadoon",
+    "area": "Hayatabad",
+    "segment": "budget_students",
+    "last_visit_days": 7,
+    "avg_spend_pkr": 1100
+  },
+  {
+    "customer_id": "c026",
+    "name": "Zainab Yousafzai",
+    "area": "Cantt",
+    "segment": "weekend_regulars",
+    "last_visit_days": 5,
+    "avg_spend_pkr": 4600
+  },
+  {
+    "customer_id": "c027",
+    "name": "Hamza Khan",
+    "area": "University Road",
+    "segment": "high_value_dormant",
+    "last_visit_days": 97,
+    "avg_spend_pkr": 6450
+  },
+  {
+    "customer_id": "c028",
+    "name": "Fatima Khalil",
+    "area": "University Road",
+    "segment": "budget_students",
+    "last_visit_days": 2,
+    "avg_spend_pkr": 1150
+  },
+  {
+    "customer_id": "c029",
+    "name": "Fatima Afridi",
+    "area": "Saddar",
+    "segment": "weekend_regulars",
+    "last_visit_days": 4,
+    "avg_spend_pkr": 3000
+  },
+  {
+    "customer_id": "c030",
+    "name": "Usman Afridi",
+    "area": "Cantt",
+    "segment": "high_value_dormant",
+    "last_visit_days": 114,
+    "avg_spend_pkr": 8450
+  },
+  {
+    "customer_id": "c031",
+    "name": "Usman Swati",
+    "area": "Hayatabad",
+    "segment": "budget_students",
+    "last_visit_days": 12,
+    "avg_spend_pkr": 1350
+  },
+  {
+    "customer_id": "c032",
+    "name": "Fatima Orakzai",
+    "area": "Hayatabad",
+    "segment": "weekend_regulars",
+    "last_visit_days": 4,
+    "avg_spend_pkr": 4500
+  },
+  {
+    "customer_id": "c033",
+    "name": "Amina Jadoon",
+    "area": "Hayatabad",
+    "segment": "high_value_dormant",
+    "last_visit_days": 109,
+    "avg_spend_pkr": 8700
+  },
+  {
+    "customer_id": "c034",
+    "name": "Salman Bangash",
+    "area": "Board Bazaar",
+    "segment": "budget_students",
+    "last_visit_days": 7,
+    "avg_spend_pkr": 650
+  },
+  {
+    "customer_id": "c035",
+    "name": "Kamran Afridi",
+    "area": "Tehkal",
+    "segment": "weekend_regulars",
+    "last_visit_days": 7,
+    "avg_spend_pkr": 2400
+  },
+  {
+    "customer_id": "c036",
+    "name": "Ayesha Mohmand",
+    "area": "Hayatabad",
+    "segment": "high_value_dormant",
+    "last_visit_days": 58,
+    "avg_spend_pkr": 10200
+  },
+  {
+    "customer_id": "c037",
+    "name": "Hamza Swati",
+    "area": "University Road",
+    "segment": "budget_students",
+    "last_visit_days": 13,
+    "avg_spend_pkr": 1000
+  },
+  {
+    "customer_id": "c038",
+    "name": "Daniyal Durrani",
+    "area": "Gulbahar",
+    "segment": "weekend_regulars",
+    "last_visit_days": 8,
+    "avg_spend_pkr": 3500
+  },
+  {
+    "customer_id": "c039",
+    "name": "Haris Qureshi",
+    "area": "University Road",
+    "segment": "high_value_dormant",
+    "last_visit_days": 60,
+    "avg_spend_pkr": 11950
+  },
+  {
+    "customer_id": "c040",
+    "name": "Haris Swati",
+    "area": "Tehkal",
+    "segment": "budget_students",
+    "last_visit_days": 27,
+    "avg_spend_pkr": 700
+  }
+]

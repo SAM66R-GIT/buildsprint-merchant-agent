@@ -1,0 +1,812 @@
+[
+  {
+    "txn_id": "t073",
+    "customer_id": "c031",
+    "merchant_id": "m2",
+    "date": "2026-12-25",
+    "amount_pkr": 2000,
+    "discount_pct": 5,
+    "net_margin_pct": 51.5
+  },
+  {
+    "txn_id": "t076",
+    "customer_id": "c013",
+    "merchant_id": "m3",
+    "date": "2026-12-25",
+    "amount_pkr": 3400,
+    "discount_pct": 5,
+    "net_margin_pct": 35.9
+  },
+  {
+    "txn_id": "t033",
+    "customer_id": "c010",
+    "merchant_id": "m1",
+    "date": "2026-12-24",
+    "amount_pkr": 550,
+    "discount_pct": 10,
+    "net_margin_pct": 44.7
+  },
+  {
+    "txn_id": "t074",
+    "customer_id": "c018",
+    "merchant_id": "m2",
+    "date": "2026-12-24",
+    "amount_pkr": 6750,
+    "discount_pct": 5,
+    "net_margin_pct": 54.2
+  },
+  {
+    "txn_id": "t035",
+    "customer_id": "c012",
+    "merchant_id": "m3",
+    "date": "2026-12-22",
+    "amount_pkr": 8750,
+    "discount_pct": 10,
+    "net_margin_pct": 36.1
+  },
+  {
+    "txn_id": "t037",
+    "customer_id": "c016",
+    "merchant_id": "m2",
+    "date": "2026-12-19",
+    "amount_pkr": 3200,
+    "discount_pct": 15,
+    "net_margin_pct": 49.2
+  },
+  {
+    "txn_id": "t015",
+    "customer_id": "c036",
+    "merchant_id": "m1",
+    "date": "2026-12-14",
+    "amount_pkr": 1300,
+    "discount_pct": 0,
+    "net_margin_pct": 52.2
+  },
+  {
+    "txn_id": "t026",
+    "customer_id": "c019",
+    "merchant_id": "m3",
+    "date": "2026-12-11",
+    "amount_pkr": 6000,
+    "discount_pct": 15,
+    "net_margin_pct": 35.7
+  },
+  {
+    "txn_id": "t030",
+    "customer_id": "c028",
+    "merchant_id": "m3",
+    "date": "2026-12-10",
+    "amount_pkr": 6750,
+    "discount_pct": 15,
+    "net_margin_pct": 36.9
+  },
+  {
+    "txn_id": "t079",
+    "customer_id": "c038",
+    "merchant_id": "m3",
+    "date": "2026-12-09",
+    "amount_pkr": 3550,
+    "discount_pct": 0,
+    "net_margin_pct": 34.9
+  },
+  {
+    "txn_id": "t065",
+    "customer_id": "c029",
+    "merchant_id": "m2",
+    "date": "2026-12-08",
+    "amount_pkr": 5250,
+    "discount_pct": 15,
+    "net_margin_pct": 44.8
+  },
+  {
+    "txn_id": "t080",
+    "customer_id": "c027",
+    "merchant_id": "m1",
+    "date": "2026-12-03",
+    "amount_pkr": 2250,
+    "discount_pct": 25,
+    "net_margin_pct": 44.2
+  },
+  {
+    "txn_id": "t039",
+    "customer_id": "c018",
+    "merchant_id": "m2",
+    "date": "2026-12-01",
+    "amount_pkr": 4150,
+    "discount_pct": 10,
+    "net_margin_pct": 48.3
+  },
+  {
+    "txn_id": "t077",
+    "customer_id": "c015",
+    "merchant_id": "m2",
+    "date": "2026-11-30",
+    "amount_pkr": 5650,
+    "discount_pct": 15,
+    "net_margin_pct": 43.1
+  },
+  {
+    "txn_id": "t010",
+    "customer_id": "c018",
+    "merchant_id": "m1",
+    "date": "2026-11-29",
+    "amount_pkr": 1200,
+    "discount_pct": 0,
+    "net_margin_pct": 52.2
+  },
+  {
+    "txn_id": "t013",
+    "customer_id": "c037",
+    "merchant_id": "m3",
+    "date": "2026-11-29",
+    "amount_pkr": 3600,
+    "discount_pct": 20,
+    "net_margin_pct": 42.9
+  },
+  {
+    "txn_id": "t014",
+    "customer_id": "c036",
+    "merchant_id": "m3",
+    "date": "2026-11-29",
+    "amount_pkr": 9450,
+    "discount_pct": 10,
+    "net_margin_pct": 40.1
+  },
+  {
+    "txn_id": "t063",
+    "customer_id": "c038",
+    "merchant_id": "m2",
+    "date": "2026-11-29",
+    "amount_pkr": 2750,
+    "discount_pct": 15,
+    "net_margin_pct": 53.4
+  },
+  {
+    "txn_id": "t085",
+    "customer_id": "c026",
+    "merchant_id": "m2",
+    "date": "2026-11-29",
+    "amount_pkr": 5500,
+    "discount_pct": 0,
+    "net_margin_pct": 54.7
+  },
+  {
+    "txn_id": "t020",
+    "customer_id": "c004",
+    "merchant_id": "m1",
+    "date": "2026-11-26",
+    "amount_pkr": 550,
+    "discount_pct": 10,
+    "net_margin_pct": 37.2
+  },
+  {
+    "txn_id": "t024",
+    "customer_id": "c033",
+    "merchant_id": "m3",
+    "date": "2026-11-24",
+    "amount_pkr": 7150,
+    "discount_pct": 10,
+    "net_margin_pct": 47.0
+  },
+  {
+    "txn_id": "t056",
+    "customer_id": "c005",
+    "merchant_id": "m2",
+    "date": "2026-11-23",
+    "amount_pkr": 5700,
+    "discount_pct": 10,
+    "net_margin_pct": 51.7
+  },
+  {
+    "txn_id": "t006",
+    "customer_id": "c012",
+    "merchant_id": "m2",
+    "date": "2026-11-22",
+    "amount_pkr": 4500,
+    "discount_pct": 15,
+    "net_margin_pct": 47.5
+  },
+  {
+    "txn_id": "t064",
+    "customer_id": "c009",
+    "merchant_id": "m2",
+    "date": "2026-11-22",
+    "amount_pkr": 3900,
+    "discount_pct": 0,
+    "net_margin_pct": 45.8
+  },
+  {
+    "txn_id": "t049",
+    "customer_id": "c019",
+    "merchant_id": "m3",
+    "date": "2026-11-20",
+    "amount_pkr": 6750,
+    "discount_pct": 5,
+    "net_margin_pct": 47.5
+  },
+  {
+    "txn_id": "t018",
+    "customer_id": "c038",
+    "merchant_id": "m1",
+    "date": "2026-11-19",
+    "amount_pkr": 1500,
+    "discount_pct": 5,
+    "net_margin_pct": 39.7
+  },
+  {
+    "txn_id": "t007",
+    "customer_id": "c006",
+    "merchant_id": "m2",
+    "date": "2026-11-17",
+    "amount_pkr": 2950,
+    "discount_pct": 10,
+    "net_margin_pct": 43.1
+  },
+  {
+    "txn_id": "t059",
+    "customer_id": "c006",
+    "merchant_id": "m2",
+    "date": "2026-11-17",
+    "amount_pkr": 3450,
+    "discount_pct": 15,
+    "net_margin_pct": 44.1
+  },
+  {
+    "txn_id": "t034",
+    "customer_id": "c027",
+    "merchant_id": "m2",
+    "date": "2026-11-16",
+    "amount_pkr": 2650,
+    "discount_pct": 15,
+    "net_margin_pct": 50.7
+  },
+  {
+    "txn_id": "t036",
+    "customer_id": "c034",
+    "merchant_id": "m3",
+    "date": "2026-11-16",
+    "amount_pkr": 2900,
+    "discount_pct": 20,
+    "net_margin_pct": 45.1
+  },
+  {
+    "txn_id": "t061",
+    "customer_id": "c032",
+    "merchant_id": "m2",
+    "date": "2026-11-16",
+    "amount_pkr": 2900,
+    "discount_pct": 5,
+    "net_margin_pct": 54.5
+  },
+  {
+    "txn_id": "t055",
+    "customer_id": "c009",
+    "merchant_id": "m1",
+    "date": "2026-11-15",
+    "amount_pkr": 2050,
+    "discount_pct": 0,
+    "net_margin_pct": 50.7
+  },
+  {
+    "txn_id": "t011",
+    "customer_id": "c030",
+    "merchant_id": "m3",
+    "date": "2026-11-14",
+    "amount_pkr": 7400,
+    "discount_pct": 20,
+    "net_margin_pct": 44.1
+  },
+  {
+    "txn_id": "t070",
+    "customer_id": "c023",
+    "merchant_id": "m3",
+    "date": "2026-11-14",
+    "amount_pkr": 2950,
+    "discount_pct": 15,
+    "net_margin_pct": 43.0
+  },
+  {
+    "txn_id": "t027",
+    "customer_id": "c002",
+    "merchant_id": "m3",
+    "date": "2026-11-13",
+    "amount_pkr": 4700,
+    "discount_pct": 20,
+    "net_margin_pct": 31.0
+  },
+  {
+    "txn_id": "t021",
+    "customer_id": "c036",
+    "merchant_id": "m3",
+    "date": "2026-11-12",
+    "amount_pkr": 6200,
+    "discount_pct": 15,
+    "net_margin_pct": 40.9
+  },
+  {
+    "txn_id": "t062",
+    "customer_id": "c015",
+    "merchant_id": "m3",
+    "date": "2026-11-12",
+    "amount_pkr": 6650,
+    "discount_pct": 15,
+    "net_margin_pct": 45.0
+  },
+  {
+    "txn_id": "t012",
+    "customer_id": "c012",
+    "merchant_id": "m1",
+    "date": "2026-11-11",
+    "amount_pkr": 1000,
+    "discount_pct": 10,
+    "net_margin_pct": 45.1
+  },
+  {
+    "txn_id": "t047",
+    "customer_id": "c010",
+    "merchant_id": "m3",
+    "date": "2026-11-07",
+    "amount_pkr": 6450,
+    "discount_pct": 20,
+    "net_margin_pct": 34.7
+  },
+  {
+    "txn_id": "t090",
+    "customer_id": "c034",
+    "merchant_id": "m3",
+    "date": "2026-11-07",
+    "amount_pkr": 3550,
+    "discount_pct": 20,
+    "net_margin_pct": 47.6
+  },
+  {
+    "txn_id": "t045",
+    "customer_id": "c037",
+    "merchant_id": "m1",
+    "date": "2026-11-06",
+    "amount_pkr": 1700,
+    "discount_pct": 20,
+    "net_margin_pct": 52.3
+  },
+  {
+    "txn_id": "t002",
+    "customer_id": "c005",
+    "merchant_id": "m3",
+    "date": "2026-11-05",
+    "amount_pkr": 2600,
+    "discount_pct": 5,
+    "net_margin_pct": 41.7
+  },
+  {
+    "txn_id": "t022",
+    "customer_id": "c040",
+    "merchant_id": "m1",
+    "date": "2026-11-05",
+    "amount_pkr": 1500,
+    "discount_pct": 20,
+    "net_margin_pct": 38.9
+  },
+  {
+    "txn_id": "t038",
+    "customer_id": "c010",
+    "merchant_id": "m3",
+    "date": "2026-11-05",
+    "amount_pkr": 6800,
+    "discount_pct": 5,
+    "net_margin_pct": 40.1
+  },
+  {
+    "txn_id": "t067",
+    "customer_id": "c030",
+    "merchant_id": "m3",
+    "date": "2026-11-05",
+    "amount_pkr": 7300,
+    "discount_pct": 0,
+    "net_margin_pct": 39.9
+  },
+  {
+    "txn_id": "t019",
+    "customer_id": "c005",
+    "merchant_id": "m1",
+    "date": "2026-11-04",
+    "amount_pkr": 1300,
+    "discount_pct": 15,
+    "net_margin_pct": 52.4
+  },
+  {
+    "txn_id": "t042",
+    "customer_id": "c034",
+    "merchant_id": "m3",
+    "date": "2026-11-04",
+    "amount_pkr": 2650,
+    "discount_pct": 20,
+    "net_margin_pct": 33.1
+  },
+  {
+    "txn_id": "t068",
+    "customer_id": "c022",
+    "merchant_id": "m3",
+    "date": "2026-11-04",
+    "amount_pkr": 6500,
+    "discount_pct": 0,
+    "net_margin_pct": 42.2
+  },
+  {
+    "txn_id": "t008",
+    "customer_id": "c030",
+    "merchant_id": "m2",
+    "date": "2026-11-03",
+    "amount_pkr": 3600,
+    "discount_pct": 15,
+    "net_margin_pct": 43.2
+  },
+  {
+    "txn_id": "t025",
+    "customer_id": "c023",
+    "merchant_id": "m1",
+    "date": "2026-11-01",
+    "amount_pkr": 550,
+    "discount_pct": 10,
+    "net_margin_pct": 47.5
+  },
+  {
+    "txn_id": "t009",
+    "customer_id": "c034",
+    "merchant_id": "m2",
+    "date": "2026-10-31",
+    "amount_pkr": 2550,
+    "discount_pct": 15,
+    "net_margin_pct": 54.3
+  },
+  {
+    "txn_id": "t058",
+    "customer_id": "c023",
+    "merchant_id": "m3",
+    "date": "2026-10-29",
+    "amount_pkr": 6600,
+    "discount_pct": 0,
+    "net_margin_pct": 31.2
+  },
+  {
+    "txn_id": "t084",
+    "customer_id": "c024",
+    "merchant_id": "m2",
+    "date": "2026-10-28",
+    "amount_pkr": 3050,
+    "discount_pct": 10,
+    "net_margin_pct": 44.9
+  },
+  {
+    "txn_id": "t040",
+    "customer_id": "c030",
+    "merchant_id": "m3",
+    "date": "2026-10-27",
+    "amount_pkr": 6150,
+    "discount_pct": 5,
+    "net_margin_pct": 32.8
+  },
+  {
+    "txn_id": "t082",
+    "customer_id": "c021",
+    "merchant_id": "m3",
+    "date": "2026-10-26",
+    "amount_pkr": 5450,
+    "discount_pct": 15,
+    "net_margin_pct": 45.9
+  },
+  {
+    "txn_id": "t041",
+    "customer_id": "c027",
+    "merchant_id": "m1",
+    "date": "2026-10-25",
+    "amount_pkr": 500,
+    "discount_pct": 10,
+    "net_margin_pct": 49.6
+  },
+  {
+    "txn_id": "t088",
+    "customer_id": "c039",
+    "merchant_id": "m2",
+    "date": "2026-10-25",
+    "amount_pkr": 3800,
+    "discount_pct": 15,
+    "net_margin_pct": 46.1
+  },
+  {
+    "txn_id": "t057",
+    "customer_id": "c023",
+    "merchant_id": "m2",
+    "date": "2026-10-24",
+    "amount_pkr": 2550,
+    "discount_pct": 15,
+    "net_margin_pct": 49.3
+  },
+  {
+    "txn_id": "t060",
+    "customer_id": "c021",
+    "merchant_id": "m2",
+    "date": "2026-10-23",
+    "amount_pkr": 5350,
+    "discount_pct": 10,
+    "net_margin_pct": 45.8
+  },
+  {
+    "txn_id": "t005",
+    "customer_id": "c034",
+    "merchant_id": "m1",
+    "date": "2026-10-21",
+    "amount_pkr": 900,
+    "discount_pct": 5,
+    "net_margin_pct": 46.9
+  },
+  {
+    "txn_id": "t044",
+    "customer_id": "c007",
+    "merchant_id": "m1",
+    "date": "2026-10-19",
+    "amount_pkr": 1150,
+    "discount_pct": 25,
+    "net_margin_pct": 45.5
+  },
+  {
+    "txn_id": "t051",
+    "customer_id": "c028",
+    "merchant_id": "m2",
+    "date": "2026-10-19",
+    "amount_pkr": 2850,
+    "discount_pct": 15,
+    "net_margin_pct": 49.3
+  },
+  {
+    "txn_id": "t054",
+    "customer_id": "c020",
+    "merchant_id": "m1",
+    "date": "2026-10-19",
+    "amount_pkr": 950,
+    "discount_pct": 20,
+    "net_margin_pct": 46.0
+  },
+  {
+    "txn_id": "t032",
+    "customer_id": "c002",
+    "merchant_id": "m3",
+    "date": "2026-10-18",
+    "amount_pkr": 9300,
+    "discount_pct": 15,
+    "net_margin_pct": 46.0
+  },
+  {
+    "txn_id": "t043",
+    "customer_id": "c020",
+    "merchant_id": "m2",
+    "date": "2026-10-18",
+    "amount_pkr": 6450,
+    "discount_pct": 10,
+    "net_margin_pct": 42.5
+  },
+  {
+    "txn_id": "t052",
+    "customer_id": "c012",
+    "merchant_id": "m2",
+    "date": "2026-10-18",
+    "amount_pkr": 2700,
+    "discount_pct": 5,
+    "net_margin_pct": 40.5
+  },
+  {
+    "txn_id": "t066",
+    "customer_id": "c022",
+    "merchant_id": "m1",
+    "date": "2026-10-16",
+    "amount_pkr": 850,
+    "discount_pct": 10,
+    "net_margin_pct": 40.3
+  },
+  {
+    "txn_id": "t071",
+    "customer_id": "c001",
+    "merchant_id": "m2",
+    "date": "2026-10-16",
+    "amount_pkr": 6250,
+    "discount_pct": 10,
+    "net_margin_pct": 42.4
+  },
+  {
+    "txn_id": "t089",
+    "customer_id": "c012",
+    "merchant_id": "m1",
+    "date": "2026-10-16",
+    "amount_pkr": 1050,
+    "discount_pct": 10,
+    "net_margin_pct": 52.4
+  },
+  {
+    "txn_id": "t078",
+    "customer_id": "c020",
+    "merchant_id": "m1",
+    "date": "2026-10-15",
+    "amount_pkr": 1800,
+    "discount_pct": 25,
+    "net_margin_pct": 44.4
+  },
+  {
+    "txn_id": "t048",
+    "customer_id": "c003",
+    "merchant_id": "m3",
+    "date": "2026-10-12",
+    "amount_pkr": 4600,
+    "discount_pct": 5,
+    "net_margin_pct": 46.2
+  },
+  {
+    "txn_id": "t029",
+    "customer_id": "c034",
+    "merchant_id": "m2",
+    "date": "2026-10-11",
+    "amount_pkr": 5900,
+    "discount_pct": 15,
+    "net_margin_pct": 45.4
+  },
+  {
+    "txn_id": "t072",
+    "customer_id": "c038",
+    "merchant_id": "m3",
+    "date": "2026-10-09",
+    "amount_pkr": 7500,
+    "discount_pct": 15,
+    "net_margin_pct": 45.3
+  },
+  {
+    "txn_id": "t087",
+    "customer_id": "c020",
+    "merchant_id": "m2",
+    "date": "2026-10-09",
+    "amount_pkr": 2350,
+    "discount_pct": 15,
+    "net_margin_pct": 57.5
+  },
+  {
+    "txn_id": "t001",
+    "customer_id": "c014",
+    "merchant_id": "m2",
+    "date": "2026-10-08",
+    "amount_pkr": 3950,
+    "discount_pct": 15,
+    "net_margin_pct": 50.8
+  },
+  {
+    "txn_id": "t028",
+    "customer_id": "c008",
+    "merchant_id": "m1",
+    "date": "2026-10-08",
+    "amount_pkr": 850,
+    "discount_pct": 0,
+    "net_margin_pct": 35.7
+  },
+  {
+    "txn_id": "t075",
+    "customer_id": "c033",
+    "merchant_id": "m2",
+    "date": "2026-10-08",
+    "amount_pkr": 5800,
+    "discount_pct": 10,
+    "net_margin_pct": 41.4
+  },
+  {
+    "txn_id": "t017",
+    "customer_id": "c012",
+    "merchant_id": "m3",
+    "date": "2026-10-07",
+    "amount_pkr": 3550,
+    "discount_pct": 20,
+    "net_margin_pct": 35.6
+  },
+  {
+    "txn_id": "t050",
+    "customer_id": "c013",
+    "merchant_id": "m3",
+    "date": "2026-10-07",
+    "amount_pkr": 2300,
+    "discount_pct": 20,
+    "net_margin_pct": 41.7
+  },
+  {
+    "txn_id": "t069",
+    "customer_id": "c032",
+    "merchant_id": "m3",
+    "date": "2026-10-06",
+    "amount_pkr": 9150,
+    "discount_pct": 20,
+    "net_margin_pct": 33.8
+  },
+  {
+    "txn_id": "t003",
+    "customer_id": "c012",
+    "merchant_id": "m1",
+    "date": "2026-10-05",
+    "amount_pkr": 2200,
+    "discount_pct": 0,
+    "net_margin_pct": 43.1
+  },
+  {
+    "txn_id": "t083",
+    "customer_id": "c017",
+    "merchant_id": "m1",
+    "date": "2026-10-05",
+    "amount_pkr": 2050,
+    "discount_pct": 5,
+    "net_margin_pct": 35.4
+  },
+  {
+    "txn_id": "t086",
+    "customer_id": "c005",
+    "merchant_id": "m3",
+    "date": "2026-10-05",
+    "amount_pkr": 8700,
+    "discount_pct": 20,
+    "net_margin_pct": 39.6
+  },
+  {
+    "txn_id": "t031",
+    "customer_id": "c016",
+    "merchant_id": "m2",
+    "date": "2026-10-03",
+    "amount_pkr": 3200,
+    "discount_pct": 5,
+    "net_margin_pct": 43.3
+  },
+  {
+    "txn_id": "t046",
+    "customer_id": "c034",
+    "merchant_id": "m3",
+    "date": "2026-10-03",
+    "amount_pkr": 4200,
+    "discount_pct": 20,
+    "net_margin_pct": 31.9
+  },
+  {
+    "txn_id": "t081",
+    "customer_id": "c015",
+    "merchant_id": "m2",
+    "date": "2026-10-03",
+    "amount_pkr": 6000,
+    "discount_pct": 10,
+    "net_margin_pct": 46.2
+  },
+  {
+    "txn_id": "t053",
+    "customer_id": "c008",
+    "merchant_id": "m3",
+    "date": "2026-10-02",
+    "amount_pkr": 2200,
+    "discount_pct": 10,
+    "net_margin_pct": 31.1
+  },
+  {
+    "txn_id": "t004",
+    "customer_id": "c013",
+    "merchant_id": "m2",
+    "date": "2026-10-01",
+    "amount_pkr": 7400,
+    "discount_pct": 0,
+    "net_margin_pct": 42.3
+  },
+  {
+    "txn_id": "t023",
+    "customer_id": "c030",
+    "merchant_id": "m2",
+    "date": "2026-10-01",
+    "amount_pkr": 7400,
+    "discount_pct": 0,
+    "net_margin_pct": 52.4
+  },
+  {
+    "txn_id": "t016",
+    "customer_id": "c011",
+    "merchant_id": "m1",
+    "date": "2026-09-30",
+    "amount_pkr": 650,
+    "discount_pct": 10,
+    "net_margin_pct": 48.0
+  }
+]
